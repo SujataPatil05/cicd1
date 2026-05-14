@@ -1,0 +1,22 @@
+# Node
+node_modules/
+
+# Build output
+build/
+**/build/
+
+dist/
+
+docker-compose.override.yml
+
+# Environment
+.env
+
+# System files
+.DS_Store
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.pem

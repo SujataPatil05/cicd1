@@ -1,0 +1,8 @@
+services:
+
+  frontend:
+
+    build: ./simple-cicd-app/frontend
+
+    ports:
+      - "80:3000"
